@@ -1,0 +1,1 @@
+-w -d C:/My_Designs/Maquina_monedas/maquina_monedas/compile -s C:/My_Designs/Maquina_monedas/library.cfg -j C:/My_Designs/Maquina_monedas/maquina_monedas/projlib.cfg -work maquina_monedas -reorder -O3 -e 100 -work maquina_monedas -2002 C:/My_Designs/Maquina_monedas/maquina_monedas/src/Maquina_monedas.vhd C:/My_Designs/Maquina_monedas/maquina_monedas/src/Banco.vhd 

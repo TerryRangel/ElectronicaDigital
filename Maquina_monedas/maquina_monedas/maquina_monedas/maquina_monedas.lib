@@ -1,0 +1,36 @@
+timestamp=1716959186096
+
+[~A]
+ModifyID=2
+Version=74
+
+[~MFT]
+0=10|0maquina_monedas.mgf|4682|1322
+1=4|1maquina_monedas.mgf|3698|2581
+3=4|3maquina_monedas.mgf|2504|1567
+
+[banco]
+A/pruebas=21|../src/Banco.vhd|12|1*3698
+BinW64/pruebas=3*2504
+I=0*2373
+I/pruebas=0*4682
+M=11|2|vf5|1716959105829|../src/Banco.vhd|0*2082*0x147f06e724ee165c3e6625f0b7677a29f091656d|0*2298*0x23b75c12e3e89f2ef000564498faa8c2
+M/pruebas=21|2|vf5|1716959186073|../src/Banco.vhd|0*2652*0x39e74abd1d57dd88a6319ee3716c04ae3325ef09|0*3270*0x20116f55b147878295aeff36dce7fc50
+R=../src/Banco.vhd|8
+Version=15.0.261.9132 (Windows64)|00000003789cd3f5370600015b00b0|29205e00c23f3260a53ddfd8caf26f0a6f1094d0e333bbf7bdd53f51e61b81fc
+Version/pruebas=15.0.261.9132 (Windows64)|00000003789cd3f5370600015b00b0|c152c8e3c0e08b1c3fc92340ff80c5dd26527262ddaa47cb266f3a3c4d9b973a80960005ae0ed17160a3b43ca3ec082f
+
+[maquina_monedas]
+A/pepe=21|../src/Maquina_monedas.vhd|25|1*2581
+BinW64/pepe=3*1567
+I=0*682
+I/pepe=0*4388
+M=11|2|vf5|1716959105738|../src/Maquina_monedas.vhd|0*206*0xd010d7ba1e191415ce538d3f2387db03da3e17ac|0*587*0x23b75c12e3e89f2ef000564498faa8c2
+M/pepe=21|2|vf5|1716959186019|../src/Maquina_monedas.vhd|0*3683*0x9e07d3badbce3338517c9b812c6758f57299da5e|0*4285*0x20116f55b147878295aeff36dce7fc50
+R=../src/Maquina_monedas.vhd|8
+Version=15.0.261.9132 (Windows64)|00000003789cd3f5370600015b00b0|7515b2cb2a40a9aecd4fa0c4b5f3f00c0044794087648f536c5747f572aead0bb711d599fc422eaecb3d273fabcde37d
+Version/pepe=15.0.261.9132 (Windows64)|00000003789cd3f5370600015b00b0|1e39a5cdf372a7cc915683f5f2712dce8dbfca9f001ffd43797b30e18027cdd2
+
+[~U]
+banco=Banco 11|0*1966|
+maquina_monedas=Maquina_Monedas 11|0*0|

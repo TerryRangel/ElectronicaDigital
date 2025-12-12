@@ -1,0 +1,40 @@
+[Project]
+Current Flow=Generic
+VCS=0
+version=4
+Current Config=compile
+[Configurations]
+compile=proyectosye
+[Library]
+ProyectoSyE=.\ProyectoSyE\ProyectoSyE.lib
+[$LibMap$]
+ProyectoSyE=.
+Active_lib=
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+REFRESH_FLOW=1
+FLOWTOOLS=NONE
+FAMILY=
+[Files]
+/ProyectoSyE.vhd=-1
+/Prueba.vhd=-1
+/untitled.asdb=-1
+/untitled.awc=-1
+/Reloj.vhd=-1
+/ProyectoFinal.vhd=-1
+/simula.asdb=-1
+/simula.awc=-1
+[Files.Data]
+.\src\ProyectoSyE.vhd=VHDL Source Code
+.\src\Prueba.vhd=VHDL Source Code
+.\src\untitled.asdb=Accelerated Waveform File
+.\src\untitled.awc=Accelerated Waveform Configuration
+.\src\Reloj.vhd=VHDL Source Code
+.\src\ProyectoFinal.vhd=VHDL Source Code
+.\src\simula.asdb=Accelerated Waveform File
+.\src\simula.awc=Accelerated Waveform Configuration
+[HierarchyViewer]
+HierarchyInformation=proyectofinal|proyecto_mero|0
+ShowHide=ShowTopLevel
+Selected=
